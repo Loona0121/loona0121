@@ -1,7 +1,7 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&section=header&text=Hi,%20I'm%20Alona&fontSize=48&fontAlignY=35&desc=BSIT%20Student&descAlignY=55)
+![Header](https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&section=header&text=Hi,%20I'm%20Alona&fontSize=48&fontAlignY=35&desc=%20&descAlignY=55)
 
 ## 💫 About Me:
-I'm interested in software development. I love building practical apps that solve real problems.
+Curious about how things work, and driven by the challenge of turning problems into practical software solutions.
 
 I'm currently developing my skills in Flutter, Dart, and Supabase through hands-on projects. My main project is MediScan, an app that helps pharmacies track medicine expiry dates.
 
